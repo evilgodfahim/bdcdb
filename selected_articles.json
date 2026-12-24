@@ -250098,5 +250098,51 @@
     "description": "মোট অর্থায়নের মধ্যে ২১৮ মিলিয়ন ডলার দেওয়া হবে ‘ওয়ান হেলথ’ প্রকল্পে, এবং বাকি ১৬০ মিলিয়ন ডলার বরাদ্দ করা হবে ‘ডিজিটাল সার্ভিস ট্রান্সফরমেশন ফর অ্যাকসেস অ্যান্ড রেজিলিয়েন্স’ (ডি-স্টার) প্রকল্পে।",
     "published": "Thu, 24 Dec 2026 04:19:42 +0600",
     "source": "https://evilgodfahim.github.io/dstar/feeds/bangla_feed.xml"
+  },
+  {
+    "id": "https://bangla.thedailystar.net/news/bangladesh/news-3992771",
+    "title": "ভারতকে দর্শনা রুটে পণ্যবাহী ট্রেন স্থগিত রাখতে বাংলাদেশের অনুরোধ",
+    "link": "https://bangla.thedailystar.net/news/bangladesh/news-3992771",
+    "description": "আজ বুধবার বাংলাদেশ রেলওয়ের পরিচালক (ট্রাফিক-পরিবহন) আনিসুর রহমান দ্য ডেইলি স্টারকে এ তথ্য নিশ্চিত করেছেন।",
+    "published": "Thu, 24 Dec 2026 08:49:33 +0600",
+    "source": "https://evilgodfahim.github.io/dstar/feeds/bangla_feed.xml"
+  },
+  {
+    "id": "https://bangla.thedailystar.net/economy/bank/news-3992721",
+    "title": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণের নির্দেশ কেন্দ্রীয় ব্যাংকের",
+    "link": "https://bangla.thedailystar.net/economy/bank/news-3992721",
+    "description": "সাইবার হামলায় আর্থিক ক্ষয়ক্ষতির নিরীক্ষা সম্পন্ন করে দুই কর্মদিবসের মধ্যে প্রতিবেদন জমা দিতে দেশের সব ব্যাংককে নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক।",
+    "published": "Thu, 24 Dec 2026 08:49:33 +0600",
+    "source": "https://evilgodfahim.github.io/dstar/feeds/bangla_feed.xml"
+  },
+  {
+    "id": "https://bangla.bdnews24.com/business/eml8ted6ha",
+    "title": "মহাসড়কে ৫ কিলোমিটার পর করা যাবে আরেকটি পেট্রোল পাম্প",
+    "link": "https://bangla.bdnews24.com/business/eml8ted6ha",
+    "description": "[বাণিজ্য] মহাসড়কে ৫ কিলোমিটার পর করা যাবে আরেকটি পেট্রোল পাম্প",
+    "published": "Thu, 24 Dec 2026 08:49:33 +0600",
+    "source": "https://evilgodfahim.github.io/bd24ar/feeds/feed-bangla.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24/2026-12-23/hy8ifkle/narail-petrol-pamp290326-01-1774757868.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bangla.bdnews24.com/business/vqajqpxo4j",
+    "title": "সাইবার হামলার ক্ষতি নিরূপণে সব ব্যাংকে হবে ২ নিরীক্ষা",
+    "link": "https://bangla.bdnews24.com/business/vqajqpxo4j",
+    "description": "[বাণিজ্য] সাইবার হামলার ক্ষতি নিরূপণে সব ব্যাংকে হবে ২ নিরীক্ষা",
+    "published": "Thu, 24 Dec 2026 08:49:33 +0600",
+    "source": "https://evilgodfahim.github.io/bd24ar/feeds/feed-bangla.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24/2026-12-22/92jei88r/cyber-security-report-221226-01.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
+  },
+  {
+    "id": "https://bangla.bdnews24.com/world/p4y6s34y6e",
+    "title": "বড়দিনের যুদ্ধবিরতির আগে ইউক্রেইনে রাশিয়ার ভয়াবহ হামলা, নিহত ১৪",
+    "link": "https://bangla.bdnews24.com/world/p4y6s34y6e",
+    "description": "[বিশ্ব] বড়দিনের যুদ্ধবিরতির আগে ইউক্রেইনে রাশিয়ার ভয়াবহ হামলা, নিহত ১৪",
+    "published": "Thu, 24 Dec 2026 08:49:33 +0600",
+    "source": "https://evilgodfahim.github.io/bd24ar/feeds/feed-bangla.xml",
+    "thumbnail": "https://media.assettype.com/bdnews24/2026-12-23/ryy1w86y/attack-in-ukraine-231226-01.jpg?w=300",
+    "thumbnail_type": "image/jpeg"
   }
 ]
