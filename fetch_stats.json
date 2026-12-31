@@ -6,19 +6,19 @@
       "capped": 0
     },
     "https://www.prothomalo.com/feed/": {
-      "fetched": 46,
-      "passed_age": 45,
-      "capped": 45
+      "fetched": 10,
+      "passed_age": 9,
+      "capped": 9
     },
     "https://evilgodfahim.github.io/bb-rss/feed.xml": {
       "fetched": 500,
-      "passed_age": 82,
-      "capped": 82
+      "passed_age": 61,
+      "capped": 61
     },
     "https://evilgodfahim.github.io/tbs/bangla.xml": {
       "fetched": 500,
-      "passed_age": 22,
-      "capped": 22
+      "passed_age": 32,
+      "capped": 32
     },
     "https://evilgodfahim.github.io/dt/bangla.xml": {
       "fetched": 82,
@@ -27,8 +27,8 @@
     },
     "https://evilgodfahim.github.io/dstar/feeds/bangla_feed.xml": {
       "fetched": 500,
-      "passed_age": 72,
-      "capped": 72
+      "passed_age": 91,
+      "capped": 91
     },
     "https://evilgodfahim.github.io/skaln/feeds/feed.xml": {
       "fetched": 500,
@@ -48,17 +48,17 @@
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 2670
+    "DIRECT": 2634
   },
-  "total_fetched": 2670,
-  "total_passed_age": 315,
-  "total_new": 98,
-  "total_signal": 24,
+  "total_fetched": 2634,
+  "total_passed_age": 287,
+  "total_new": 87,
+  "total_signal": 18,
   "total_longread": 0,
-  "total_signal_deduped": 24,
+  "total_signal_deduped": 18,
   "total_longread_deduped": 0,
-  "timestamp": "2026-12-31T18:11:33.786595",
+  "timestamp": "2026-12-31T23:38:17.183015",
   "total_signal_gemini": 231,
-  "total_signal_mistral": 24,
+  "total_signal_mistral": 18,
   "total_after_dedup": 0
 }
