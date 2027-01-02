@@ -6,9 +6,9 @@
       "capped": 0
     },
     "https://www.prothomalo.com/feed/": {
-      "fetched": 16,
-      "passed_age": 16,
-      "capped": 16
+      "fetched": 7,
+      "passed_age": 7,
+      "capped": 7
     },
     "https://evilgodfahim.github.io/bb-rss/feed.xml": {
       "fetched": 500,
@@ -48,16 +48,16 @@
   },
   "per_method": {
     "KL": 0,
-    "DIRECT": 2640
+    "DIRECT": 2631
   },
-  "total_fetched": 2640,
-  "total_passed_age": 324,
-  "total_new": 86,
+  "total_fetched": 2631,
+  "total_passed_age": 315,
+  "total_new": 78,
   "total_signal": 12,
   "total_longread": 0,
   "total_signal_deduped": 12,
   "total_longread_deduped": 0,
-  "timestamp": "2027-01-01T20:36:57.879930",
+  "timestamp": "2027-01-02T01:42:17.208645",
   "total_signal_gemini": 231,
   "total_signal_mistral": 12,
   "total_after_dedup": 0
